@@ -1,0 +1,40 @@
+/* --- Style de la Navigation --- */
+
+.main-nav ul {
+    list-style: none; /* Enlève les puces */
+    padding: 0;
+    margin: 10px 0 0 0; /* Ajoute un peu d'espace au-dessus */
+    display: flex; /* Permet d'aligner les éléments horizontalement */
+    justify-content: flex-start; /* Aligne les liens à gauche */
+    background-color: #0066cc; /* Bleu légèrement plus foncé pour la barre */
+}
+
+.main-nav li {
+    /* Maintient les list-items alignés sans marge extérieure */
+}
+
+.main-nav a {
+    color: white; /* Texte en blanc */
+    text-decoration: none; /* Enlève le soulignement */
+    padding: 10px 15px;
+    display: block; /* Permet au padding d'être efficace sur toute la zone */
+    transition: background-color 0.3s; /* Effet de transition pour le survol */
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: #004d99; /* Couleur au survol et pour la page active */
+}
+
+/* Ajustement de l'en-tête pour le design */
+header {
+    background-color: #007bff; /* Un bleu vif */
+    color: white;
+    padding: 20px 0 0 0; /* Réduction du padding pour mieux contrôler la nav */
+    text-align: center; /* Centre le titre et le sous-titre */
+}
+
+header h1, header p {
+    padding: 0 20px; /* Ajoute un padding horizontal au contenu de l'en-tête */
+    margin-bottom: 5px;
+}

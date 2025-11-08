@@ -1,0 +1,83 @@
+/* --- Style Spécifique au Tableau de Bord (Skills et Projets) --- */
+
+/* Style pour la section Compétences */
+.skills-section h2 {
+    color: #007bff; /* Assure la cohérence des titres */
+    border-bottom: 2px solid #f4f4f9;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.skill-item {
+    margin-bottom: 20px;
+}
+
+/* Conteneur de la barre de progression (le fond gris) */
+.progress-bar-container {
+    background-color: #e9ecef;
+    border-radius: 5px;
+    height: 20px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+/* La barre de progression colorée */
+.progress-bar {
+    height: 100%;
+    border-radius: 5px;
+    transition: width 0.8s ease-in-out; /* Animation pour un effet sympa */
+}
+
+/* Niveaux de Compétence (simulés par la largeur) */
+.php-bar {
+    background-color: #8892bf; /* Couleur pour PHP */
+    width: 75%; /* Niveau de compétence : 75% */
+}
+
+.html-css-bar {
+    background-color: #e34c26; /* Couleur pour HTML/CSS */
+    width: 90%; /* Niveau de compétence : 90% */
+}
+
+.js-bar {
+    background-color: #f7df1e; /* Couleur pour JavaScript */
+    width: 60%; /* Niveau de compétence : 60% */
+}
+
+
+/* Style pour la section Projets */
+.projects-section h2 {
+    color: #28a745; /* Couleur différente pour les projets */
+    border-bottom: 2px solid #f4f4f9;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.project-list {
+    display: flex;
+    flex-wrap: wrap; /* Permet de passer à la ligne si l'écran est petit */
+    gap: 20px; /* Espace entre les cartes de projets */
+    justify-content: center;
+}
+
+.project-card {
+    flex: 1 1 300px; /* Permet à la carte de prendre au moins 300px de large */
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-left: 5px solid #007bff; /* Bande de couleur pour un meilleur design */
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.project-tech {
+    font-size: 0.9em;
+    color: #6c757d; /* Texte gris pour les technologies */
+    font-style: italic;
+    margin-bottom: 10px;
+}

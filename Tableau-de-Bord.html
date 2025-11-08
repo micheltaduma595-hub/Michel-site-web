@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord - Mon Portfolio</title>
+    <link rel="stylesheet" href="index.html"> 
+     <link rel="stylesheet" href="Tableau-de-Bord.css"> 
+</head>
+<body>
+    <header>
+        <h1>Tableau de Bord</h1>
+        <p>Aperçu de mes compétences et de mes réalisations.</p>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="tableau-de-bord.html" class="active">Tableau de bord</a></li>
+                <li><a href="index.html#a-propos">À Propos</a></li> 
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card skills-section">
+            <h2>📊 Mes Compétences Techniques</h2>
+            
+            <div class="skill-item">
+                <p>PHP (Back-End)</p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar php-bar"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <p>HTML & CSS</p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar html-css-bar"></div>
+                </div>
+            </div>
+
+            <div class="skill-item">
+                <p>JavaScript (Front-End)</p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar js-bar"></div>
+                </div>
+            </div>
+            
+        </section>
+
+        <section class="card projects-section">
+            <h2>⭐ Projets Récents</h2>
+            
+            <div class="project-list">
+                <article class="project-card">
+                    <h3>Site Vitrine PHP</h3>
+                    <p class="project-tech">PHP, MySQL, HTML</p>
+                    <p>Développement d'un site vitrine complet avec gestion de base de données pour un client fictif.</p>
+                </article>
+                
+                <article class="project-card">
+                    <h3>Application To-Do JS</h3>
+                    <p class="project-tech">JavaScript, CSS</p>
+                    <p>Création d'une application de liste de tâches interactive utilisant le DOM en JavaScript pur.</p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Intégration HTML/CSS</h3>
+                    <p class="project-tech">HTML5, CSS3</p>
+                    <p>Intégration et responsive design d'une maquette graphique fournie.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Réalisé avec❤️ et VS Code.</p>
+    </footer>
+</body>
+</html>
